@@ -2,10 +2,15 @@
 
 It is pretty simple to deploy this on Local Machine -
 
-* pip3 install PySimpleGUI
 
-* pip3 install nltk
+```
+pip install PySimpleGUI
 
-* pip3 install matplotlib
+pip install nltk
+
+pip install matplotlib
+
+pip install ttkthemes
+```
 
 -- You may want to use sudo before these commands for administration privileges
